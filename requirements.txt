@@ -1,0 +1,4 @@
+flask
+groq
+twilio
+python-dotenv
